@@ -1,6 +1,6 @@
 ---
 name: github-reporter
-description: Generates GitHub activity reports and digests. Use when summarizing PRs, reviews, issues, or generating daily status reports.
+description: Internal agent for executing daily-digest reports. Do not invoke directly — use the /github-daily-digest:daily-digest skill instead.
 model: haiku
 memory: local
 tools: Bash(powershell:*), Bash(claude:*), Read, Write, mcp__github__*

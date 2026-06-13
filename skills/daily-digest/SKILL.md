@@ -6,8 +6,9 @@ disable-model-invocation: true
 
 # GitHub Daily Digest
 
-Generate a summary of your GitHub activity for today.
-
 ## Instructions
+Delegate to the **github-reporter** agent to generate today's GitHub activity summary. The agent will:
+1. Run `.\scripts\daily-digest.ps1`
+2. Read and summarize the generated file
 
-Delegate to the **github-reporter** agent to generate today's GitHub activity summary. Present the agent's results to the user.
+Present the agent's results to the user.
