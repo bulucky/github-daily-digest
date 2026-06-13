@@ -6,3 +6,6 @@
 
 # digest output
 digest-*.md
+
+# log
+skills/daily-digest/.usage-log
