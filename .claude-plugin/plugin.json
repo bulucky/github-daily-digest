@@ -1,0 +1,9 @@
+{
+    "name": "github-daily-digest",
+    "version": "1.0.0",
+    "description": "Generate a daily GitHub activity summary with open PRs, pending reviews, and assigned issues",
+    "author":{
+        "name": "Hizam"
+    },
+    "license": "MIT"
+}

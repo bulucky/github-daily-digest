@@ -1,1 +1,0 @@
-- [bulucky-github-user](user_bulucky.md) — Authenticated GitHub user, same as local git user "hizam"

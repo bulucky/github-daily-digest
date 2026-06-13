@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "mcp__github__*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -File \"$CLAUDE_PROJECT_DIR/skills/daily-digest/log-usage.ps1\""
+          }
+        ]
+      }
+    ]
+  }
+}
+  
