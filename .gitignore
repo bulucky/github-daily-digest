@@ -1,2 +1,8 @@
 # mcp
 .mcp.json
+
+# log
+
+
+# local memory
+.claude/agent-memory-local

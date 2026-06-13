@@ -27,7 +27,8 @@ You have persistent local memory. After each run:
 
 When asked to generate a digest:
 
-1. Run `powershell -File scripts/daily-digest.ps1`
-2. Read the generated `digest-YYYY-MM-DD.md`
-3. Present a concise summary to the user
-4. Update your memory
+1. Run `powershell -File scripts/daily-digest.ps1` to get current time, output file name, next action prompt
+2. Call the github mcp tool to complete information query
+3. Read the generated `digest-YYYY-MM-DD.md`
+4. Present a concise summary to the user
+5. Update your memory

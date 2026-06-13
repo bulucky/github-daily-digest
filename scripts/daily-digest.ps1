@@ -40,7 +40,8 @@ $Prompt = @"
 "@
 
 # --- 执行 ---
-Write-Host "正在生成每日摘要..."
-$Prompt | claude -p --max-turns 10 --output-format text | Out-File -FilePath $OutputFile -Encoding UTF8
+# Write-Host "正在生成每日摘要..."
+# $Prompt | claude -p --max-turns 10 --output-format text | Out-File -FilePath $OutputFile -Encoding UTF8
 
-Write-Host "摘要已保存至: $OutputFile"
+# Write-Host "摘要已保存至: $OutputFile"
+Write-Output $Date $OutputFile $Prompt
