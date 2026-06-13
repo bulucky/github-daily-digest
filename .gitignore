@@ -1,8 +1,8 @@
 # mcp
-.mcp.json
-
-# log
-
+# .mcp.json
 
 # local memory
 .claude/agent-memory-local
+
+# digest output
+digest-*.md
