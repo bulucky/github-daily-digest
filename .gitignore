@@ -9,3 +9,6 @@ digest-*.md
 
 # log
 skills/daily-digest/.usage-log
+
+# env
+.env

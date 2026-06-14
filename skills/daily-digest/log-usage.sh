@@ -1,0 +1,1 @@
+echo "$(date -Iseconds)" >> "$CLAUDE_PROJECT_DIR/skills/daily-digest/.usage-log"

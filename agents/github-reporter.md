@@ -20,7 +20,7 @@ Generate a daily GitHub activity digest.
 
 ## Workflow
 
-1. **Get date**: `powershell -File scripts/daily-digest.ps1` → store as $DATE
+1. **Get date**: `bash scripts/daily-digest.sh` → store as $DATE
 2. **Query** (three calls, no more):
    - `mcp__github__search_pull_requests` → "author:me state:open"
    - `mcp__github__search_pull_requests` → "review-requested:me state:open"
